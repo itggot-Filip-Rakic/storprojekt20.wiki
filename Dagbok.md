@@ -5,3 +5,5 @@
 2020-01-30 Idag gjorde jag registringen och inloggningen till min sida. Nästa lektion ska jag fixa mina RESFUL ROUTES ordentligt så att den inte förstör något i senare stadier. 
 
 2020-02-06 Idag började jag med att fixa mina RESTFUL ROUTES och jag jag till en API som validerar ifall ditt ingame namn stämmer överens med spelets databas. Jag hade lite provblem med att ruby inte ville använda https, så det tog en del från lektionen. Sedan var jag tvungen att göra om många slim filer pga RESTFUL ROUTES. Nästa gång ska jag fortsätta med RESTFUL ROUTES(märkte i slutet av lektionen att man också behövde RESTFUL POST:s 👎 ) och kanske börja med att man ska kunna edit:a sin profil. 
+
+2020-02-20 Det blev inte att fortsätta med RESTFUL ROUTES då jag behövde ändra alla db sql förfrågningar(och validingar) skulle flytta till en model.rb fil för att få MVC. Detta tog upp hela lektion då man var tvungen att tänka om hur jag skulle strukturera koden för att det skulle fungera. Nästa lektion ska jag förhoppningsvist fortsätta med att göra min RESTFUL ROUTES och kanske förja med en edit funktion till sin profil om vi inte får något som gör att vi måste omstrukturera hela koden. 

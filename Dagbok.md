@@ -11,3 +11,15 @@
 2020-02-27 Jag har gjort klart RESTFUL ROUTES till de slim filerna jag har nu. Sedan har jag också fixat en validering till som kollar ifall det finns en avändare med samma "ingame username". Jag har också gjort en del små fixar som jag inte hann.  Nästa gång ska jag fixa en dynamisk inloggning så man kan logga ut och så man kan kolla sin profil. Där ska jag också försöka göra så man kand edit:a sin profil. Ifall jag hinner med detta ska jag börja med själva forumet där man ska kunna post:a sin inlägg(där jag kommer lägga till att man kan uppdatera, svara, ta bort, kanske att man kan gilla). 
 
 2020-03-19 Idag har försökt fixa inloggningen, hade problem i slutet med att den redirectartill en /error som jag inte har. Men detta går nog att fixa lätt nästa lektion. Jag gjorde också ett before block som gör en timeout ifall man skickar för många post. Nästa gång ska jag bli klar med inloggningen och börja med att edita sin profil. 
+
+2020-03-26 Inloggningen blev fixad helt. Error slimen tog borts helt och jag gjorde det dymansikt med ett felmeddeleande som returnas. Jag fixade också en bugg med before blocket(problemet blev att de blev för många redirects så sidan crashade). Jag började också med post delen så man kan lägga upp posts. Det ska jag fortsätta med nästa gång.
+
+2020-04-02 Jag gjorde färdigt post delen, så nu kan göra en post, dock har jag inte fixat så man kan se (Create i crud är klart). Jag gjorde också en del små fixar på user delen. Nästa gång ska jag fixa så man kan läsa sina posts(Read delen i crud). 
+
+2020-04-09 Jag har fixat read delen och börjat med att Admin har fler privilegier och börjat lite på update delen. Jag fick ett syntax error i SQL som tog en tid hitta, då problemet var ett "," på ett ställe där det inte behövdes, tex i UPDATE post SET name = "hejsan", written = "osedf24" WHERE post_id = 5 så var det ett "," i mellan WHERE och "osedf24". Nästa gång ska jag fixa update delen och delete.
+
+2020-04-18 Jag har fixat klart raden nu så man kan trycka där och kolla noga på post + om man äger eller är admin kan man välja mellan en edit eller delete knapp. Delete knapper fungerar bara just nu dock. Nästa gång ska jag fixa update. 
+
+2020-05-01 Jag har fixat update så det fungerar helt och installetat  så Yardoc fungerar. Nu kan man uppdatera vilket innebär att hela CRUD delen är klar. Nästa gång ska jag fixa Yardoc och en reletionstabell med ett delete cascade liknade funktion då det krävs för A. Om jag hinner ska jag fixa min MD fil, då skisser och tabellen är utdaterade. 
+
+2020-05-14 Jag har fixat klart yardoc och lagt till så md filen är bra. Jag han inte med att fixa en relationstabell pga att den var jobbig att fixa med delete cascade, då den gjorde så hela databasen förstördes flera gånger. Om jag hade haft mer tid skulle jag fixat en cascade liknade funktion som några andra så åt mig att göra från början. Det blir ingen nästa gång :(
